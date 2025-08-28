@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+    <style>
+        body {
+          font-family: Arial, Helvetica, sans-serif;
+          margin: 0;
+        }
+        
+        .container {
+          width: 500px;
+          margin: 0 auto;
+        }
+        
+        h3 {
+          text-align: center;
+        }
+        
+        form {
+          padding: 20px;
+        }
+        
+        input {
+          width: 25%;
+          padding: 10px;
+          margin-bottom: 10px;
+          border: 1px solid #ccc;
+        }
+        
+        button {
+          width: 25%;
+          padding: 10px;
+          background-color: #000;
+          color: #fff;
+          border: 0;
+          cursor: pointer;
+        }
+        
+        a {
+          text-decoration: none;
+          color: #000;
+        }
+      </style>
+<head>
+  <title>Smart Parking Registration</title>
+</head>
+<body>
+    <center>
+        <h1>Register for Smart Parking System</h1>
+        
+        <form class="pure-form" action="index.html" method="post">
+           <input type="text" name="name" required placeholder="Full Name"><br>
+            <br>
+           <input type="email" name="email" required placeholder="Email"><br>
+            <br>
+            <input type="text" name="username" required placeholder="Username"><br>
+            <br>
+           <input type="text"  name="phno" pattern="^\d{10}$" required placeholder="Phone Number"><br><br>
+
+           <input type="text" name="vehicle_no" pattern="[A-Z]{2}[0-9]{2}[A-Z]{1,2}[0-9]{4}" required placeholder="Vehicle Number (e.g. AP29AB1234)"><br><br>
+        
+            <input type="password" id="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{10,}" required placeholder="Password"><br><br>
+
+            <input type="password"  id="confirm_password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{10,}" required placeholder="Confirm Password"><br><br>
+        
+                <button type="submit" class="pure-button pure-button-primary">Register</button>
+           
+        </form>
+    </center>
+    <script>
+    var password = document.getElementById("password")
+    , confirm_password = document.getElementById("confirm_password");
+    
+    function validatePassword(){
+    if(password.value != confirm_password.value) {
+    confirm_password.setCustomValidity("Passwords Don't Match");
+    } else {
+    confirm_password.setCustomValidity('');
+    }
+    }
+    
+    password.onchange = validatePassword;
+    confirm_password.onkeyup = validatePassword;
+    </script>
+    
+</body>
+</html>

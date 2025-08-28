@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parking History - Smart Parking System</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: row;
+    }
+
+    .nav {
+      width: 220px;
+      background-color: #333;
+      min-height: 100vh;
+      padding: 20px 0;
+    }
+
+    .nav .logo {
+      display: block;
+      margin: 0 auto 30px auto;
+      width: 100px;
+    }
+
+    .nav ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    .nav ul li {
+      margin: 10px 0;
+    }
+
+    .nav ul li a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      padding: 10px 20px;
+      transition: background 0.3s;
+    }
+
+    .nav ul li a:hover,
+    .nav ul li a.active {
+      background-color: #575757;
+      border-radius: 5px;
+    }
+
+    .content {
+      flex-grow: 1;
+      padding: 30px;
+    }
+
+    .content h1 {
+      margin-bottom: 20px;
+      text-align: center;
+      color: #333;
+    }
+
+    .history-table {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    th, td {
+      text-align: center;
+      padding: 12px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background-color: #28a745;
+      color: white;
+      position: sticky;
+      top: 0;
+    }
+
+    tr:hover {
+      background-color: #f1f1f1;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .nav {
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .nav ul li {
+        margin: 5px;
+      }
+
+      .nav ul li a {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="nav">
+      <img src="images/logo.png" class="logo" alt="Smart Parking Logo">
+      <ul>
+        <li><a href="userprofile.html">Profile</a></li>
+        <li><a href="bookslot.html">Book Slot</a></li>
+        <li><a href="availableslots.html">Available Slots</a></li>
+        <li><a href="mybookings.html">My Bookings</a></li>
+        <li><a href="payment.html">Payment</a></li>
+        <li><a href="reviews.html">Ratings & Reviews</a></li>
+        <li><a href="parkinghistory.html" class="active">Parking History</a></li>
+        <li><a href="notifications.html">Notifications</a></li>
+        <li><a href="support.html">Support</a></li>
+      </ul>
+    </div>
+
+    <div class="content">
+      <h1>Parking History</h1>
+      <div class="history-table">
+        <table>
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Slot ID</th>
+              <th>Location</th>
+              <th>Entry Time</th>
+              <th>Exit Time</th>
+              <th>Duration</th>
+              <th>Amount Paid</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2025-04-20</td>
+              <td>SLOT-12</td>
+              <td>KL University Block A</td>
+              <td>10:00 AM</td>
+              <td>12:30 PM</td>
+              <td>2 hrs 30 mins</td>
+              <td>₹50</td>
+            </tr>
+            <tr>
+              <td>2025-04-18</td>
+              <td>SLOT-05</td>
+              <td>KL University Block C</td>
+              <td>3:15 PM</td>
+              <td>5:00 PM</td>
+              <td>1 hr 45 mins</td>
+              <td>₹40</td>
+            </tr>
+            <!-- Add more rows as needed -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

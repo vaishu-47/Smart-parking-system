@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - Smart Parking System</title>
+    <link rel="stylesheet" href="style.css">
+    <script>
+        function handleSubmit(event) {
+            event.preventDefault();  // Prevent form submission to simulate the response
+
+            // Get user input
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const issue = document.getElementById('issue').value;
+
+            // Check if the fields are empty
+            if (name === "" || email === "" || issue === "") {
+                alert("Please fill in all fields.");
+                return;
+            }
+
+            // Show confirmation message
+            alert(`Thank you, ${name}! Your issue has been received. We will respond to you at ${email} soon.\n\nYour Issue:\n${issue}`);
+
+            // Optionally, clear the form after submission
+            document.getElementById('support-form').reset();
+        }
+    </script>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav">
+            <img src="images/parking.png" class="logo" alt="Smart Parking Logo">
+            <ul>
+                <li><a href="userprofile.html">Profile</a></li>
+                <li><a href="bookslot.html">Book Slot</a></li>
+                <li><a href="availableslots.html">Available Slots</a></li>
+                <li><a href="mybookings.html">My Bookings</a></li>
+                <li><a href="payment.html">Payment</a></li>
+                <li><a href="ratings&reviews.html">Ratings & Reviews</a></li>
+                <li><a href="parkinghistory.html">Parking History</a></li>
+                <li><a href="support.html" class="active">Support</a></li>
+            </ul>
+        </nav>
+
+        <main class="support-content">
+            <h1>Need Help?</h1>
+            <p>If you're experiencing any issues or have questions, please reach out to us through the form below. We will get back to you as soon as possible.</p>
+
+            <form id="support-form" class="support-form" onsubmit="handleSubmit(event)">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="issue">Describe Your Issue:</label>
+                <textarea id="issue" name="issue" rows="5" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <div class="contact-info">
+                <h3>Contact Support</h3>
+                <p><strong>Email:</strong> support@smartparking.com</p>
+                <p><strong>Phone:</strong> +91 98765 43210</p>
+                <p><strong>Hours:</strong> Mon - Sat, 9:00 AM to 6:00 PM</p>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

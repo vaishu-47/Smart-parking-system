@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=devicewidth, initial-scale=1.0">
+<title>Reverse Number</title>
+</head>
+<body>
+<h2>Reverse an Integer</h2>
+<label for="numberInput">Enter a number:</label>
+<input type="number" id="numberInput">
+<button
+onclick="reverseAndDisplay()">Reverse</button>
+<p id="result"></p>
+<script>
+function reverseNumber(num) {
+let reversedStr =
+Math.abs(num).toString().split('').reverse().join('');
+return parseInt(reversedStr, 10) * Math.sign(num);
+}
+function reverseAndDisplay() {
+let input =
+document.getElementById("numberInput").value;
+let reversed = reverseNumber(parseInt(input));
+document.getElementById("result").innerText =
+"Reversed Number: " + reversed;
+}
+</script>
+</body>
+</html>

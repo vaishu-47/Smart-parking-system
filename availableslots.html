@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Available Parking Slots</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      text-align: center;
+      padding: 12px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    th {
+      background-color: #007bff;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    .status {
+      font-weight: bold;
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    .available {
+      background-color: #d4edda;
+      color: #155724;
+    }
+
+    .booked {
+      background-color: #f8d7da;
+      color: #721c24;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Available Parking Slots</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Location</th>
+          <th>Slot ID</th>
+          <th>Slot Type</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Parking A - City Center</td>
+          <td>A1</td>
+          <td>4-Wheeler</td>
+          <td><span class="status available">Available</span></td>
+        </tr>
+        <tr>
+          <td>Parking A - City Center</td>
+          <td>A2</td>
+          <td>2-Wheeler</td>
+          <td><span class="status booked">Booked</span></td>
+        </tr>
+        <tr>
+          <td>Parking B - Railway Station</td>
+          <td>B1</td>
+          <td>4-Wheeler</td>
+          <td><span class="status available">Available</span></td>
+        </tr>
+        <tr>
+          <td>Parking C - Mall Area</td>
+          <td>C3</td>
+          <td>EV Charging</td>
+          <td><span class="status booked">Booked</span></td>
+        </tr>
+        <tr>
+          <td>Parking C - Mall Area</td>
+          <td>C4</td>
+          <td>4-Wheeler</td>
+          <td><span class="status available">Available</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
